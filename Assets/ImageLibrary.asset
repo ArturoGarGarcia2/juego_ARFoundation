@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ImageLibrary
+  m_EditorClassIdentifier: Unity.XR.ARSubsystems::UnityEngine.XR.ARSubsystems.XRReferenceImageLibrary
+  m_GuidLow: 5093119836694234483
+  m_GuidHigh: 11879420189293217159
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 4703531075451770494
+      m_GuidHigh: 2958816452289600134
+    m_SerializedTextureGuid:
+      m_GuidLow: 16403303505602890135
+      m_GuidHigh: 11411622468602324122
+    m_Size: {x: 0.03, y: 0.02}
+    m_SpecifySize: 1
+    m_Name: arbol
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4987325350562860414
+      m_GuidHigh: 16218321804116988830
+    m_SerializedTextureGuid:
+      m_GuidLow: 9611820913255453446
+      m_GuidHigh: 8224713295294409051
+    m_Size: {x: 0.03, y: 0.019195313}
+    m_SpecifySize: 1
+    m_Name: bici
+    m_Texture: {fileID: 0}
