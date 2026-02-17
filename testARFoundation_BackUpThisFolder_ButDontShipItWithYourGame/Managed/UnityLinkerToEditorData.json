@@ -20,6 +20,7 @@
             "name": "NavMeshSettings",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 1,
@@ -67,6 +68,7 @@
             "name": "AudioBehaviour",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 0,
@@ -82,6 +84,7 @@
             "name": "AudioListener",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 0,
@@ -126,6 +129,7 @@
             "name": "Camera",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 0,
@@ -147,6 +151,7 @@
             "name": "Cubemap",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 0,
@@ -168,6 +173,7 @@
             "name": "EditorExtension",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 1,
@@ -183,6 +189,7 @@
             "name": "GameObject",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 0,
@@ -216,6 +223,7 @@
             "name": "LevelGameManager",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 1,
@@ -225,6 +233,7 @@
             "name": "Light",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 0,
@@ -252,6 +261,7 @@
             "name": "LightmapSettings",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 0,
@@ -273,6 +283,7 @@
             "name": "Material",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 0,
@@ -281,7 +292,8 @@
           {
             "name": "Mesh",
             "scenes": [
-              "Assets/Scenes/GameScene.unity"
+              "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -289,7 +301,8 @@
           {
             "name": "MeshFilter",
             "scenes": [
-              "Assets/Scenes/GameScene.unity"
+              "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -297,7 +310,8 @@
           {
             "name": "MeshRenderer",
             "scenes": [
-              "Assets/Scenes/GameScene.unity"
+              "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -306,6 +320,7 @@
             "name": "MonoBehaviour",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 0,
@@ -321,6 +336,7 @@
             "name": "MonoScript",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 1,
@@ -330,6 +346,7 @@
             "name": "NamedObject",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 1,
@@ -369,6 +386,7 @@
             "name": "RectTransform",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 0,
@@ -384,6 +402,7 @@
             "name": "RenderSettings",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 0,
@@ -417,6 +436,7 @@
             "name": "Shader",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 0,
@@ -444,6 +464,7 @@
             "name": "Sprite",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 0,
@@ -944,7 +965,8 @@
           {
             "name": "BoxCollider",
             "scenes": [
-              "Assets/Scenes/GameScene.unity"
+              "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1371,6 +1393,7 @@
             "name": "Font",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 0,
@@ -1415,6 +1438,7 @@
             "name": "Canvas",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 0,
@@ -1430,6 +1454,7 @@
             "name": "CanvasRenderer",
             "scenes": [
               "Assets/Scenes/GameScene.unity",
+              "Assets/Scenes/GPS.unity",
               "Assets/Scenes/MenuScene.unity"
             ],
             "dependencyType": 0,
